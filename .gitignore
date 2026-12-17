@@ -1,0 +1,10 @@
+.DS_Store
+*.asv
+*.m~
+*.mat
+!/trainedDigitNetwork_40x3.mat
+/mnist/
+/Bitmap-Numbers-Dataset*/
+/data/
+/results/
+/work/
