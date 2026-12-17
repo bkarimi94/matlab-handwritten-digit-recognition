@@ -4,6 +4,28 @@
 
 This project builds a neural network from scratch to recognize a single handwritten digit from 0 through 9. The MATLAB script implements the forward pass, backpropagation and stochastic gradient descent directly with matrix operations. The included trained network lets you try a prediction immediately.
 
+## Mathematical Background and Research Report
+
+This project began with a mathematical investigation of neural
+network construction inspired by Gilbert Strang's article,
+*The Functions of Deep Learning*.
+
+The accompanying report develops three numerical examples of
+neural network construction from the ground up, exploring:
+
+- Matrix transformations and network architecture
+- Rectified Linear Unit (ReLU) activation functions
+- Piecewise linear functions
+- Forward propagation
+- Loss functions
+- Backpropagation and the chain rule
+- Stochastic gradient descent (SGD)
+
+The mathematical concepts developed in this report form the
+foundation of the MATLAB implementation presented in this repository.
+
+📄 [View the Full Mathematical Report](./Neural_Net_Construction.pdf)
+
 ## Try the network
 
 Use MATLAB R2024b (the development version) or a compatible release with the image functions used by the script, including `imresize`. The code uses local functions within a script and does not call Deep Learning Toolbox.
