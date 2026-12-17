@@ -16,7 +16,7 @@ Use MATLAB R2024b (the development version) or a compatible release with the ima
 Neural_Network_Construction_40x3
 ```
 
-4. Enter `identify` and select [examples/seven.png](examples/seven.png). The expected prediction for the supplied weights is **7**.
+4. Enter `identify` and select [seven.png](seven.png). The expected prediction for the supplied weights is **7**.
 5. Try your own PNG, JPEG, BMP or TIFF image. Use one digit with a plain background. The program always chooses one of the ten digits, even for an ambiguous image.
 
 ## How a prediction works
@@ -59,4 +59,4 @@ The [Bitmap Numbers Dataset](https://github.com/KentoNishi/Bitmap-Numbers-Datase
 
 - `Neural_Network_Construction_40x3.m` contains the MATLAB program.
 - `trainedDigitNetwork_40x3.mat` contains only `A`, `b`, `C` and `numHiddenLayers`.
-- `examples/seven.png` is a synthetic 28 × 28 test image.
+- `seven.png` is a synthetic 28 × 28 test image.
